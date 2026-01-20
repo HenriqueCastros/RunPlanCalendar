@@ -1,0 +1,410 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+@layer base {
+  :root {
+    --background: 220 20% 97%;
+    --foreground: 222 47% 11%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    --primary: 16 90% 55%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 14% 96%;
+    --secondary-foreground: 222 47% 11%;
+
+    --muted: 220 14% 96%;
+    --muted-foreground: 220 9% 46%;
+
+    --accent: 220 14% 96%;
+    --accent-foreground: 222 47% 11%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 16 90% 55%;
+
+    --radius: 0.75rem;
+
+    --workout-easy: 142 71% 45%;
+    --workout-tempo: 38 92% 50%;
+    --workout-interval: 0 84% 60%;
+    --workout-long: 262 83% 58%;
+    --workout-rest: 220 9% 46%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 16 90% 55%;
+  }
+
+  .dark {
+    --background: 222 47% 6%;
+    --foreground: 210 40% 98%;
+
+    --card: 222 47% 9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222 47% 9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 16 90% 55%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 217 33% 17%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217 33% 17%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 217 33% 17%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 210 40% 98%;
+
+    --success: 142 71% 35%;
+    --success-foreground: 0 0% 100%;
+
+    --border: 217 33% 17%;
+    --input: 217 33% 17%;
+    --ring: 16 90% 55%;
+
+    --sidebar-background: 222 47% 6%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 16 90% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 217 33% 17%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 217 33% 17%;
+    --sidebar-ring: 16 90% 55%;
+  }
+
+  /* Taylor Swift Theme - Base (Lover era as default) */
+  .theme-taylor-swift {
+    --background: 330 30% 97%;
+    --foreground: 330 50% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 330 50% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 330 50% 15%;
+
+    --primary: 330 70% 55%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 280 40% 95%;
+    --secondary-foreground: 330 50% 15%;
+
+    --muted: 330 20% 94%;
+    --muted-foreground: 330 15% 45%;
+
+    --accent: 200 70% 85%;
+    --accent-foreground: 330 50% 15%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 280 60% 55%;
+    --success-foreground: 0 0% 100%;
+
+    --border: 330 25% 88%;
+    --input: 330 25% 88%;
+    --ring: 330 70% 55%;
+
+    --workout-easy: 280 60% 55%;
+    --workout-tempo: 330 70% 55%;
+    --workout-interval: 350 80% 60%;
+    --workout-long: 200 70% 50%;
+    --workout-rest: 330 15% 55%;
+
+    --sidebar-background: 330 30% 97%;
+    --sidebar-foreground: 330 50% 15%;
+    --sidebar-primary: 330 70% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 280 40% 95%;
+    --sidebar-accent-foreground: 330 50% 15%;
+    --sidebar-border: 330 25% 88%;
+    --sidebar-ring: 330 70% 55%;
+  }
+
+  /* Folklore Era - Earthy, muted tones */
+  .theme-taylor-swift.era-folklore {
+    --background: 40 20% 96%;
+    --foreground: 30 20% 20%;
+    --card: 40 15% 98%;
+    --card-foreground: 30 20% 20%;
+    --primary: 35 25% 45%;
+    --primary-foreground: 40 20% 98%;
+    --secondary: 40 15% 90%;
+    --secondary-foreground: 30 20% 20%;
+    --muted: 40 15% 92%;
+    --muted-foreground: 35 15% 45%;
+    --accent: 150 15% 85%;
+    --accent-foreground: 30 20% 20%;
+    --border: 40 15% 85%;
+    --input: 40 15% 85%;
+    --ring: 35 25% 45%;
+    --workout-easy: 150 20% 45%;
+    --workout-tempo: 35 30% 50%;
+    --workout-interval: 20 40% 55%;
+    --workout-long: 200 20% 45%;
+    --workout-rest: 40 10% 55%;
+  }
+
+  /* Evermore Era - Forest greens and warm browns */
+  .theme-taylor-swift.era-evermore {
+    --background: 90 15% 95%;
+    --foreground: 90 20% 18%;
+    --card: 90 10% 98%;
+    --card-foreground: 90 20% 18%;
+    --primary: 140 30% 35%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 45 20% 88%;
+    --secondary-foreground: 90 20% 18%;
+    --muted: 90 12% 90%;
+    --muted-foreground: 90 15% 40%;
+    --accent: 45 25% 80%;
+    --accent-foreground: 90 20% 18%;
+    --border: 90 12% 82%;
+    --input: 90 12% 82%;
+    --ring: 140 30% 35%;
+    --workout-easy: 140 35% 40%;
+    --workout-tempo: 45 40% 50%;
+    --workout-interval: 20 50% 50%;
+    --workout-long: 180 25% 40%;
+    --workout-rest: 90 10% 50%;
+  }
+
+  /* Midnights Era - Deep blues and purples */
+  .theme-taylor-swift.era-midnights {
+    --background: 240 25% 12%;
+    --foreground: 220 30% 92%;
+    --card: 240 25% 16%;
+    --card-foreground: 220 30% 92%;
+    --primary: 250 60% 65%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 240 30% 22%;
+    --secondary-foreground: 220 30% 92%;
+    --muted: 240 25% 20%;
+    --muted-foreground: 220 20% 60%;
+    --accent: 280 40% 50%;
+    --accent-foreground: 0 0% 100%;
+    --border: 240 25% 25%;
+    --input: 240 25% 25%;
+    --ring: 250 60% 65%;
+    --workout-easy: 280 50% 55%;
+    --workout-tempo: 250 60% 65%;
+    --workout-interval: 340 60% 60%;
+    --workout-long: 200 50% 55%;
+    --workout-rest: 240 20% 45%;
+  }
+
+  /* Reputation Era - Black, dark grays, and snake gold */
+  .theme-taylor-swift.era-reputation {
+    --background: 0 0% 8%;
+    --foreground: 0 0% 92%;
+    --card: 0 0% 12%;
+    --card-foreground: 0 0% 92%;
+    --primary: 45 80% 50%;
+    --primary-foreground: 0 0% 8%;
+    --secondary: 0 0% 18%;
+    --secondary-foreground: 0 0% 92%;
+    --muted: 0 0% 16%;
+    --muted-foreground: 0 0% 55%;
+    --accent: 0 70% 45%;
+    --accent-foreground: 0 0% 100%;
+    --border: 0 0% 22%;
+    --input: 0 0% 22%;
+    --ring: 45 80% 50%;
+    --workout-easy: 45 70% 45%;
+    --workout-tempo: 0 60% 50%;
+    --workout-interval: 0 80% 45%;
+    --workout-long: 0 0% 40%;
+    --workout-rest: 0 0% 35%;
+  }
+
+  /* 1989 Era - Bright blues, polaroid vibes */
+  .theme-taylor-swift.era-1989 {
+    --background: 200 40% 96%;
+    --foreground: 210 50% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 210 50% 15%;
+    --primary: 195 85% 50%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 200 30% 92%;
+    --secondary-foreground: 210 50% 15%;
+    --muted: 200 25% 93%;
+    --muted-foreground: 200 20% 45%;
+    --accent: 340 70% 85%;
+    --accent-foreground: 210 50% 15%;
+    --border: 200 25% 88%;
+    --input: 200 25% 88%;
+    --ring: 195 85% 50%;
+    --workout-easy: 170 60% 45%;
+    --workout-tempo: 195 80% 50%;
+    --workout-interval: 340 70% 60%;
+    --workout-long: 260 50% 55%;
+    --workout-rest: 200 15% 55%;
+  }
+
+  /* Red Era - Bold reds, autumn vibes */
+  .theme-taylor-swift.era-red {
+    --background: 15 30% 96%;
+    --foreground: 0 30% 15%;
+    --card: 15 20% 98%;
+    --card-foreground: 0 30% 15%;
+    --primary: 0 75% 50%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 30 40% 92%;
+    --secondary-foreground: 0 30% 15%;
+    --muted: 20 25% 93%;
+    --muted-foreground: 15 20% 45%;
+    --accent: 45 60% 80%;
+    --accent-foreground: 0 30% 15%;
+    --border: 20 25% 85%;
+    --input: 20 25% 85%;
+    --ring: 0 75% 50%;
+    --workout-easy: 140 45% 45%;
+    --workout-tempo: 0 70% 50%;
+    --workout-interval: 350 80% 55%;
+    --workout-long: 30 60% 50%;
+    --workout-rest: 20 15% 50%;
+  }
+
+  /* Speak Now Era - Purple and enchanted */
+  .theme-taylor-swift.era-speak-now {
+    --background: 280 30% 97%;
+    --foreground: 280 40% 15%;
+    --card: 280 20% 99%;
+    --card-foreground: 280 40% 15%;
+    --primary: 280 65% 55%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 280 35% 93%;
+    --secondary-foreground: 280 40% 15%;
+    --muted: 280 25% 94%;
+    --muted-foreground: 280 20% 45%;
+    --accent: 320 50% 85%;
+    --accent-foreground: 280 40% 15%;
+    --border: 280 25% 88%;
+    --input: 280 25% 88%;
+    --ring: 280 65% 55%;
+    --workout-easy: 320 50% 55%;
+    --workout-tempo: 280 60% 55%;
+    --workout-interval: 340 70% 60%;
+    --workout-long: 260 55% 50%;
+    --workout-rest: 280 15% 55%;
+  }
+
+  /* Fearless Era - Golden and sparkly */
+  .theme-taylor-swift.era-fearless {
+    --background: 45 35% 96%;
+    --foreground: 40 40% 15%;
+    --card: 45 25% 99%;
+    --card-foreground: 40 40% 15%;
+    --primary: 42 85% 50%;
+    --primary-foreground: 40 40% 12%;
+    --secondary: 45 40% 92%;
+    --secondary-foreground: 40 40% 15%;
+    --muted: 45 30% 93%;
+    --muted-foreground: 40 25% 45%;
+    --accent: 35 60% 80%;
+    --accent-foreground: 40 40% 15%;
+    --border: 45 30% 85%;
+    --input: 45 30% 85%;
+    --ring: 42 85% 50%;
+    --workout-easy: 140 50% 45%;
+    --workout-tempo: 42 80% 50%;
+    --workout-interval: 15 70% 55%;
+    --workout-long: 200 45% 50%;
+    --workout-rest: 45 15% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+@layer components {
+  .workout-badge-easy {
+    @apply bg-[hsl(var(--workout-easy))] text-white;
+  }
+  
+  .workout-badge-tempo {
+    @apply bg-[hsl(var(--workout-tempo))] text-white;
+  }
+  
+  .workout-badge-interval {
+    @apply bg-[hsl(var(--workout-interval))] text-white;
+  }
+  
+  .workout-badge-long {
+    @apply bg-[hsl(var(--workout-long))] text-white;
+  }
+  
+  .workout-badge-rest {
+    @apply bg-[hsl(var(--workout-rest))] text-white;
+  }
+}
+
+@layer utilities {
+  .animate-bounce-slow {
+    animation: bounce 2s infinite;
+  }
+  
+  .animate-pulse-glow {
+    animation: pulse-glow 2s ease-in-out infinite;
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 0 0 hsl(var(--primary) / 0.4);
+  }
+  50% {
+    box-shadow: 0 0 20px 10px hsl(var(--primary) / 0);
+  }
+}
+
+@keyframes confetti-fall {
+  0% {
+    transform: translateY(-100vh) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(100vh) rotate(720deg);
+    opacity: 0;
+  }
+}
+
+.confetti {
+  position: fixed;
+  width: 10px;
+  height: 10px;
+  animation: confetti-fall 3s ease-out forwards;
+}
