@@ -1,4 +1,4 @@
-export type WorkoutType = 'easy' | 'tempo' | 'interval' | 'long' | 'rest';
+export type WorkoutType = 'easy' | 'tempo' | 'interval' | 'long' | 'rest' | 'steady' | 'race';
 
 export type SegmentType = 'run' | 'walk' | 'rest' | 'jog' | 'sprint';
 export type Pace = 'easy' | 'moderate' | 'hard' | 'sprint';

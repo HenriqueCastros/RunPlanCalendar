@@ -71,7 +71,7 @@ export const WorkoutDetailModal: React.FC<WorkoutDetailModalProps> = ({
             <span className="text-xs text-muted-foreground">Date</span>
           </div>
 
-          {totalDistance && totalDistance > 0 && (
+          {totalDistance > 0 && (
             <div className="flex flex-col items-center p-3 bg-muted rounded-lg">
               <Route className="w-5 h-5 text-muted-foreground mb-1" />
               <span className="text-sm font-medium">

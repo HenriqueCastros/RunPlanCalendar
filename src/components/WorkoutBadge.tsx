@@ -13,6 +13,8 @@ const typeLabels: Record<WorkoutType, string> = {
   interval: 'Interval',
   long: 'Long Run',
   rest: 'Rest',
+  steady: 'Steady',
+  race: 'Race'
 };
 
 export const WorkoutBadge: React.FC<WorkoutBadgeProps> = ({ type, className }) => {
