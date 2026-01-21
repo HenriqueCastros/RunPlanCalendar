@@ -7,144 +7,330 @@ import { Textarea } from '@/components/ui/textarea';
 import { Upload, FileJson, AlertCircle, Sparkles } from 'lucide-react';
 import { toast } from 'sonner';
 
-const sampleProgram: TrainingProgram = {
-  programName: "5K Training Plan",
-  athleteName: "Runner",
-  startDate: "2026-01-20",
-  workouts: [
-    { 
-      id: "1", 
-      date: "2026-01-20", 
-      title: "Easy Run", 
-      description: "Light jog to warm up your legs", 
-      type: "easy", 
-      steps: [
-        { type: "run", distance: 3, pace: "easy" }
+const sampleProgram = {
+  "programName": "Sedentary to 5K: 8-Week Build",
+  "goal": "5K in 35-40 minutes",
+  "workouts": [
+    {
+      "id": "1",
+      "date": "2026-01-14",
+      "title": "Week 1 - Session 1",
+      "type": "interval",
+      "distance": 0,
+      "steps": [
+        {
+          "reps": 6,
+          "segments": [
+            { "type": "run", "duration": 60, "pace": "easy" },
+            { "type": "walk", "duration": 120 }
+          ]
+        }
       ]
     },
-    { id: "2", date: "2026-01-21", title: "Rest Day", description: "Recovery and stretching", type: "rest" },
-    { 
-      id: "3", 
-      date: "2026-01-22", 
-      title: "Tempo Run", 
-      description: "Moderate pace with focus on form", 
-      type: "tempo", 
-      steps: [
-        { type: "run", distance: 4, pace: "moderate" }
+    {
+      "id": "2",
+      "date": "2026-01-16",
+      "title": "Week 1 - Session 2",
+      "type": "interval",
+      "steps": [
+        {
+          "reps": 6,
+          "segments": [
+            { "type": "run", "duration": 60, "pace": "easy" },
+            { "type": "walk", "duration": 120 }
+          ]
+        }
       ]
     },
-    { 
-      id: "4", 
-      date: "2026-01-23", 
-      title: "Easy Run", 
-      description: "Light recovery run", 
-      type: "easy", 
-      steps: [
-        { type: "run", distance: 3, pace: "easy" }
+    {
+      "id": "3",
+      "date": "2026-01-18",
+      "title": "Week 1 - Session 3",
+      "type": "interval",
+      "steps": [
+        {
+          "reps": 8,
+          "segments": [
+            { "type": "run", "duration": 60, "pace": "easy" },
+            { "type": "walk", "duration": 120 }
+          ]
+        }
       ]
     },
-    { 
-      id: "5", 
-      date: "2026-01-24", 
-      title: "Interval Training", 
-      description: "Mixed intervals with walk/run", 
-      type: "interval", 
-      steps: [
-        { type: "run", distance: 1, pace: "easy", description: "Warmup" },
-        { reps: 3, segments: [
-          { type: "walk", duration: 30 },
-          { type: "run", duration: 30, pace: "hard" }
-        ]},
-        { type: "rest", duration: 60 },
-        { reps: 5, segments: [
-          { type: "walk", duration: 30 },
-          { type: "run", duration: 30, pace: "hard" }
-        ]},
-        { type: "run", distance: 1, pace: "easy", description: "Cooldown" }
-      ],
-      notes: "Focus on maintaining consistent pace across all intervals" 
-    },
-    { id: "6", date: "2026-01-25", title: "Rest Day", description: "Active recovery - light stretching", type: "rest" },
-    { 
-      id: "7", 
-      date: "2026-01-26", 
-      title: "Long Run", 
-      description: "Steady pace, focus on endurance", 
-      type: "long", 
-      steps: [
-        { type: "run", distance: 8, pace: "easy" }
+    {
+      "id": "4",
+      "date": "2026-01-21",
+      "title": "Week 2 - Session 1",
+      "type": "interval",
+      "steps": [
+        {
+          "reps": 5,
+          "segments": [
+            { "type": "run", "duration": 120, "pace": "easy" },
+            { "type": "walk", "duration": 120 }
+          ]
+        }
       ]
     },
-    { 
-      id: "8", 
-      date: "2026-01-27", 
-      title: "Easy Run", 
-      description: "Recovery jog", 
-      type: "easy", 
-      steps: [
-        { type: "jog", distance: 3, pace: "easy" }
+    {
+      "id": "5",
+      "date": "2026-01-23",
+      "title": "Week 2 - Session 2",
+      "type": "interval",
+      "steps": [
+        {
+          "reps": 5,
+          "segments": [
+            { "type": "run", "duration": 120, "pace": "easy" },
+            { "type": "walk", "duration": 120 }
+          ]
+        }
       ]
     },
-    { 
-      id: "9", 
-      date: "2026-01-28", 
-      title: "Tempo Run", 
-      description: "Comfortably hard pace", 
-      type: "tempo", 
-      steps: [
-        { type: "run", distance: 1, pace: "easy", description: "Warmup" },
-        { type: "run", distance: 3, pace: "moderate" },
-        { type: "run", distance: 1, pace: "easy", description: "Cooldown" }
+    {
+      "id": "6",
+      "date": "2026-01-25",
+      "title": "Week 2 - Session 3",
+      "type": "interval",
+      "steps": [
+        {
+          "reps": 6,
+          "segments": [
+            { "type": "run", "duration": 120, "pace": "easy" },
+            { "type": "walk", "duration": 120 }
+          ]
+        }
       ]
     },
-    { id: "10", date: "2026-01-29", title: "Rest Day", description: "Rest and hydrate", type: "rest" },
-    { 
-      id: "11", 
-      date: "2026-01-30", 
-      title: "Interval Training", 
-      description: "Sprint intervals", 
-      type: "interval", 
-      steps: [
-        { type: "jog", distance: 1, pace: "easy", description: "Warmup" },
-        { reps: 8, segments: [
-          { type: "sprint", distance: 0.2, pace: "sprint" },
-          { type: "walk", duration: 60 }
-        ]},
-        { type: "jog", distance: 1, pace: "easy", description: "Cooldown" }
+    {
+      "id": "7",
+      "date": "2026-01-28",
+      "title": "Week 3 - Session 1",
+      "type": "interval",
+      "steps": [
+        {
+          "reps": 5,
+          "segments": [
+            { "type": "run", "duration": 180, "pace": "easy" },
+            { "type": "walk", "duration": 60 }
+          ]
+        }
       ]
     },
-    { 
-      id: "12", 
-      date: "2026-01-31", 
-      title: "Easy Run", 
-      description: "Light jog", 
-      type: "easy", 
-      steps: [
-        { type: "run", distance: 3, pace: "easy" }
+    {
+      "id": "8",
+      "date": "2026-01-30",
+      "title": "Week 3 - Session 2",
+      "type": "interval",
+      "steps": [
+        {
+          "reps": 5,
+          "segments": [
+            { "type": "run", "duration": 180, "pace": "easy" },
+            { "type": "walk", "duration": 60 }
+          ]
+        }
       ]
     },
-    { 
-      id: "13", 
-      date: "2026-02-01", 
-      title: "Long Run", 
-      description: "Build endurance", 
-      type: "long", 
-      steps: [
-        { type: "run", distance: 10, pace: "easy" }
+    {
+      "id": "9",
+      "date": "2026-02-01",
+      "title": "Week 3 - Session 3",
+      "type": "interval",
+      "steps": [
+        {
+          "reps": 6,
+          "segments": [
+            { "type": "run", "duration": 180, "pace": "easy" },
+            { "type": "walk", "duration": 60 }
+          ]
+        }
       ]
     },
-    { 
-      id: "14", 
-      date: "2026-02-02", 
-      title: "Race Day 5K", 
-      description: "Give it your all!", 
-      type: "tempo", 
-      steps: [
-        { type: "run", distance: 5, pace: "hard" }
-      ],
-      notes: "Taper properly before race day" 
+    {
+      "id": "10",
+      "date": "2026-02-04",
+      "title": "Week 4 - Session 1",
+      "type": "interval",
+      "steps": [
+        {
+          "reps": 3,
+          "segments": [
+            { "type": "run", "duration": 300, "pace": "steady" },
+            { "type": "walk", "duration": 120 }
+          ]
+        }
+      ]
     },
-  ],
+    {
+      "id": "11",
+      "date": "2026-02-06",
+      "title": "Week 4 - Session 2",
+      "type": "interval",
+      "steps": [
+        {
+          "reps": 3,
+          "segments": [
+            { "type": "run", "duration": 300, "pace": "steady" },
+            { "type": "walk", "duration": 120 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "date": "2026-02-08",
+      "title": "Week 4 - Session 3",
+      "type": "interval",
+      "steps": [
+        {
+          "reps": 2,
+          "segments": [
+            { "type": "run", "duration": 480, "pace": "steady" },
+            { "type": "walk", "duration": 180 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "date": "2026-02-11",
+      "title": "Week 5 - Session 1",
+      "type": "interval",
+      "steps": [
+        {
+          "reps": 2,
+          "segments": [
+            { "type": "run", "duration": 480, "pace": "target" },
+            { "type": "walk", "duration": 120 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "date": "2026-02-13",
+      "title": "Week 5 - Session 2",
+      "type": "interval",
+      "steps": [
+        {
+          "reps": 2,
+          "segments": [
+            { "type": "run", "duration": 600, "pace": "target" },
+            { "type": "walk", "duration": 180 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "date": "2026-02-15",
+      "title": "Week 5 - Long Run",
+      "type": "steady",
+      "steps": [
+        { "type": "run", "duration": 900, "pace": "easy" }
+      ]
+    },
+    {
+      "id": "16",
+      "date": "2026-02-18",
+      "title": "Week 6 - Session 1",
+      "type": "interval",
+      "steps": [
+        {
+          "reps": 2,
+          "segments": [
+            { "type": "run", "duration": 720, "pace": "target" },
+            { "type": "walk", "duration": 120 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "date": "2026-02-20",
+      "title": "Week 6 - Session 2",
+      "type": "interval",
+      "steps": [
+        {
+          "reps": 2,
+          "segments": [
+            { "type": "run", "duration": 900, "pace": "target" },
+            { "type": "walk", "duration": 120 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "date": "2026-02-22",
+      "title": "Week 6 - Long Run",
+      "type": "steady",
+      "steps": [
+        { "type": "run", "duration": 1200, "pace": "easy" }
+      ]
+    },
+    {
+      "id": "19",
+      "date": "2026-02-25",
+      "title": "Week 7 - Session 1",
+      "type": "interval",
+      "steps": [
+        {
+          "reps": 2,
+          "segments": [
+            { "type": "run", "duration": 900, "pace": "target" },
+            { "type": "walk", "duration": 120 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "date": "2026-02-27",
+      "title": "Week 7 - Session 2",
+      "type": "steady",
+      "steps": [
+        { "type": "run", "duration": 1200, "pace": "target" }
+      ]
+    },
+    {
+      "id": "21",
+      "date": "2026-03-01",
+      "title": "Week 7 - Long Run",
+      "type": "steady",
+      "steps": [
+        { "type": "run", "duration": 1800, "pace": "easy" }
+      ]
+    },
+    {
+      "id": "22",
+      "date": "2026-03-04",
+      "title": "Week 8 - Taper 1",
+      "type": "steady",
+      "steps": [
+        { "type": "run", "duration": 600, "pace": "easy" }
+      ]
+    },
+    {
+      "id": "23",
+      "date": "2026-03-06",
+      "title": "Week 8 - Taper 2",
+      "type": "steady",
+      "steps": [
+        { "type": "run", "duration": 900, "pace": "easy" }
+      ]
+    },
+    {
+      "id": "24",
+      "date": "2026-03-08",
+      "title": "RACE DAY",
+      "type": "race",
+      "steps": [
+        { "type": "run", "distance": 5, "unit": "km", "pace": "target" }
+      ]
+    }
+  ]
 };
 
 interface JsonImporterProps {
