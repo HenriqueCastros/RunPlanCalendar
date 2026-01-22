@@ -104,7 +104,7 @@ const sampleProgram = {
     },
     {
       "id": "7",
-      "date": "2026-01-28",
+      "date": "2026-01-27",
       "title": "Week 3 - Session 1",
       "type": "interval",
       "steps": [
@@ -119,7 +119,7 @@ const sampleProgram = {
     },
     {
       "id": "8",
-      "date": "2026-01-30",
+      "date": "2026-01-29",
       "title": "Week 3 - Session 2",
       "type": "interval",
       "steps": [
@@ -149,7 +149,7 @@ const sampleProgram = {
     },
     {
       "id": "10",
-      "date": "2026-02-04",
+      "date": "2026-02-03",
       "title": "Week 4 - Session 1",
       "type": "interval",
       "steps": [
@@ -164,7 +164,7 @@ const sampleProgram = {
     },
     {
       "id": "11",
-      "date": "2026-02-06",
+      "date": "2026-02-05",
       "title": "Week 4 - Session 2",
       "type": "interval",
       "steps": [
@@ -194,7 +194,7 @@ const sampleProgram = {
     },
     {
       "id": "13",
-      "date": "2026-02-11",
+      "date": "2026-02-10",
       "title": "Week 5 - Session 1",
       "type": "interval",
       "steps": [
@@ -209,7 +209,7 @@ const sampleProgram = {
     },
     {
       "id": "14",
-      "date": "2026-02-13",
+      "date": "2026-02-12",
       "title": "Week 5 - Session 2",
       "type": "interval",
       "steps": [
@@ -233,7 +233,7 @@ const sampleProgram = {
     },
     {
       "id": "16",
-      "date": "2026-02-18",
+      "date": "2026-02-17",
       "title": "Week 6 - Session 1",
       "type": "interval",
       "steps": [
@@ -248,7 +248,7 @@ const sampleProgram = {
     },
     {
       "id": "17",
-      "date": "2026-02-20",
+      "date": "2026-02-19",
       "title": "Week 6 - Session 2",
       "type": "interval",
       "steps": [
@@ -272,7 +272,7 @@ const sampleProgram = {
     },
     {
       "id": "19",
-      "date": "2026-02-25",
+      "date": "2026-02-24",
       "title": "Week 7 - Session 1",
       "type": "interval",
       "steps": [
@@ -287,7 +287,7 @@ const sampleProgram = {
     },
     {
       "id": "20",
-      "date": "2026-02-27",
+      "date": "2026-02-26",
       "title": "Week 7 - Session 2",
       "type": "steady",
       "steps": [
@@ -305,7 +305,7 @@ const sampleProgram = {
     },
     {
       "id": "22",
-      "date": "2026-03-04",
+      "date": "2026-03-03",
       "title": "Week 8 - Taper 1",
       "type": "steady",
       "steps": [
@@ -314,7 +314,7 @@ const sampleProgram = {
     },
     {
       "id": "23",
-      "date": "2026-03-06",
+      "date": "2026-03-05",
       "title": "Week 8 - Taper 2",
       "type": "steady",
       "steps": [
